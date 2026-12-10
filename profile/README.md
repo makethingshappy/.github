@@ -7,6 +7,7 @@ High-quality hardware modules and software for seamless IoT/IIoT integration.
 ## 📋 Contents
 
 - [🔧 Our Ecosystem](#-our-ecosystem)
+- [🚀 Get Started](#-get-started)
 - [📊 Software Compatibility](#software-compatibility)
   - [Carrier Boards](#carrier-boards)
   - [IoTextra — Software Compatibility](#iotextra--software-compatibility)
@@ -24,15 +25,27 @@ High-quality hardware modules and software for seamless IoT/IIoT integration.
 | Layer | Product | Description |
 |---|---|---|
 | **Software** | [IoTflow](https://github.com/makethingshappy/IoTflow) | Workflow orchestration platform. Node-RED + MQTT + MicroPython |
-| **Controllers** | [IoTsmart](https://github.com/makethingshappy/IoTsmart) | SoM boards: ESP32-S3, RP2040, RP2350A |
+| **Controllers** | [IoTsmart](https://github.com/makethingshappy/IoTsmart) | Controller boards: ESP32-S3, RP2040, RP2350A and XIAO modules |
 | **Carrier Boards** | [IoTbase](https://github.com/makethingshappy/IoTbase) | Professional carrier boards for Arduino Nano, Raspberry Pi Pico, Adafruit Feather |
 | **Carrier Boards** | [IoTbase-RPi](https://github.com/makethingshappy/IoTbase-RPi-Test) | Carrier board for Raspberry Pi (SBC) |
 | **I/O Modules** | [IoTextra-Digital](https://github.com/makethingshappy/IoTextra-Digital) | Isolated digital I/O modules and relays |
 | **I/O Modules** | [IoTextra-Analog](https://github.com/makethingshappy/IoTextra-Analog) | High-precision analog I/O modules |
 | **I/O Modules** | [IoTextra-Combo](https://github.com/makethingshappy/IoTextra-Combo) | Hybrid analog & digital I/O modules |
-| **Smart Home** | [IoThome](https://github.com/makethingshappy/IoThome) | Standalone Tasmota ecosystem for smart home |
 | **Smart Home** | [MTH for ESPHome](https://github.com/makethingshappy/MTH-for-ESPHome) | ESPHome support for makethingshappy.io modules: ready-to-flash configs and setup guide |
+| **Smart Home** | [MTH for Tasmota (formerly IoThome)](https://github.com/makethingshappy/IoThome) | Tasmota templates and Berry drivers for smart home |
 | **Adapters** | [Shields](https://github.com/makethingshappy/Shields) | Adapters connecting Arduino, Feather, Pico, Teensy to mikroBUS |
+
+---
+
+## 🚀 Get Started
+
+Pick your software platform and open the setup guide:
+
+| I want to use | Start here |
+|---|---|
+| ESPHome | [MTH for ESPHome setup guide](https://github.com/makethingshappy/MTH-for-ESPHome/blob/main/Documentation/Setup.md) |
+| Tasmota | [MTH for Tasmota (formerly IoThome) setup guide](https://github.com/makethingshappy/IoThome/blob/main/Documentation/Setup.md) |
+| Node-RED, MQTT, Blynk | [IoTflow setup guide](https://github.com/makethingshappy/IoTflow/blob/main/Documentation/SETUP.md) |
 
 ---
 
@@ -40,9 +53,9 @@ High-quality hardware modules and software for seamless IoT/IIoT integration.
 
 IoTextra modules work with three software platforms:
 
-- **[IoTflow](https://github.com/makethingshappy/IoTflow)** — Node-RED, MQTT and Blynk
-- **[IoThome](https://github.com/makethingshappy/IoThome)** — Tasmota templates and Berry drivers
 - **[MTH for ESPHome](https://github.com/makethingshappy/MTH-for-ESPHome)** — ESPHome configs ([setup guide](https://github.com/makethingshappy/MTH-for-ESPHome/blob/main/Documentation/Setup.md))
+- **[MTH for Tasmota (formerly IoThome)](https://github.com/makethingshappy/IoThome)** — Tasmota templates and Berry drivers
+- **[IoTflow](https://github.com/makethingshappy/IoTflow)** — Node-RED, MQTT and Blynk
 
 The tables below show what is available for each carrier board and IoTextra module.
 
@@ -211,5 +224,7 @@ The tables below show what is available for each carrier board and IoTextra modu
 Articles and press about our projects — [view full list](PUBLICATIONS.md)
 
 ---
+
+If you find these projects useful, a ⭐ on the repository helps other makers and integrators find it.
 
 *© Make Things Happy — makethingshappy.io*
