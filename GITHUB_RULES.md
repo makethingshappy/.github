@@ -12,6 +12,7 @@
 **4. Module folder structure.**
 - Module folder root: `README.md`, `SKU.md`, `overview.md`, `*-logo.svg`, `examples/`, revision folders `v.X.XX/`.
 - Revision folder: `docs/`, `hardware/`, `media/`, `synergy.yml`, `host-map.yaml`. `synergy.yml` and `host-map.yaml` are not moved.
+- A revision folder may cover two revisions, e.g. `Combo/v.3.03_and_v.3.04`. Docs Sync finds it by the revision taken from the SKU. Such a folder is not renamed.
 - Module folder names are the Short Names. They must not be renamed.
 
 **5. File names.** Docs Sync finds documents by name: `docs/…Datasheet…pdf`, `hardware/…Schematic…pdf`, `docs/…Pinout…(png|jpg|pdf)`, `hardware/*.step`. Example: `IoTextra MOSFET2 - Datasheet - Rev.3-02.pdf`.
@@ -37,9 +38,8 @@
 
 | Repository | Applies | Does not apply (yet) |
 |---|---|---|
-| IoTextra-Digital | the whole Instruction | — |
+| IoTextra-Digital, IoTextra-Analog, IoTextra-Combo | the whole Instruction | Analog, Combo: module folders still contain `software.svg` and `placeholder.txt`; Analog has `test/` instead of `examples/`. Not to be moved or deleted without the owner's command |
 | IoTsmart, IoTbase | sections 1–3, 6 (OVERVIEW only), 7, 9–12, 14; from section 4 — module folder names | Docs Sync, `synergy.yml`, sections 5, 8; structure of section 4 (folders still contain `overview.svg`, `software.svg`, `placeholder.txt`; IoTbase RPi has no `overview.md`) |
-| IoTextra-Analog, IoTextra-Combo | same as IoTsmart and IoTbase | same; to be brought to the Digital scheme by the next revision |
 | `.github` | sections 1–3, 9–12, 14 | sections 4–8 |
 
 **14. Exception.** The Instructions themselves are changed only on the owner's direct command.
